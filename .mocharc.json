@@ -1,0 +1,5 @@
+{
+  "spec": "tests/mocha/**/*.test.js",
+  "recurcise": true,
+  "timeout": 5000
+}
